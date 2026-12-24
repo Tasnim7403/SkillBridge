@@ -1,3 +1,18 @@
+
+## Database Configuration
+
+1. Create the `skillbridge` database using the SQL script:
+   `database/01_create_database.sql`.
+2. Copy `src/main/resources/db.properties.example`.
+3. Rename the copy to `db.properties`.
+4. Configure the MySQL URL, port, username and password.
+5. Run `Main.java`.
+
+The default development port is 3307.
+Adjust it according to your MySQL installation.
+
+Never commit real database credentials to GitHub.
+
 # SkillBridge
 
 Java Swing desktop application for exchanging skills between university students.
